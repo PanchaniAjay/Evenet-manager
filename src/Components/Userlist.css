@@ -1,0 +1,40 @@
+.sidebar1{
+max-width: 10%;    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+.mainpart2{
+    width: 80%;
+    width: auto;
+    margin-left: 200px;
+}
+.userlisthight{
+    overflow-y: hidden;
+}
+.adminnavbarr{
+    color: white;
+}
+.adminnavbarr:hover{
+    color: black;
+}
+.card-in{
+    margin-top: 30px;
+    margin-left: 70px;
+}
+
+
+
+@media only screen and (max-width: 768px) {
+    .mainpart2{
+        width: 85%;
+        margin-left: 55px;
+    }
+    .sidebar1{
+        max-width: 15%;    display: flex;
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+    
+}

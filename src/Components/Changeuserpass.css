@@ -1,0 +1,23 @@
+.card-userpassword{
+    margin-top: 66px;
+    width: 550px;
+    margin-left: 35px;
+}
+
+@media only screen and (max-width: 768px) {
+    .changeuserpass  .signining img {
+       
+            /* overflow-x: hidden; */
+            /* width: 100%; */
+            /* max-width: 100%; */
+            height:40vh;
+            /* object-fit: cover; */
+        }
+
+        .card-userpassword {
+            margin-top: 13px;
+            width: 346px;
+            margin-left: 7px;
+        }
+    
+}

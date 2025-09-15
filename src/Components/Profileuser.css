@@ -1,0 +1,14 @@
+.sidebar {
+    height: 100vh;
+    padding: 20px;
+}
+
+.list-group-item {
+    background-color: #21262d;
+    border: none;
+    color: white;
+}
+
+.list-group-item:hover {
+    background-color: #343a40;
+}

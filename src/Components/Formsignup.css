@@ -1,0 +1,14 @@
+.fontcolor{
+    color:black;
+}
+.xrow{
+    overflow-x:hidden;
+}
+.signinbt{
+    
+    width: 100PX;
+}
+
+@media only screen and (max-width: 768px) {
+    
+}

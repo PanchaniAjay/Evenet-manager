@@ -1,0 +1,32 @@
+.maincard{
+   padding-top: 0px;
+    margin-left:344px;
+    margin-right: 104px;
+}
+.maincardwidth{
+    height: 100vh;
+    width: 80%;
+}
+.mainpart2{
+    height: auto;
+}
+.textpad{
+    padding: 0px;
+    height: 27px;
+}
+.signinbt1{
+    width: 100%;
+}
+
+@media only screen and (max-width: 768px) {
+    .maincard{
+        padding-top: 0px;
+         margin-left:0px;
+         margin-right: 0px;
+     }
+     .maincardwidth{
+        height: 100vh;
+        width: 99%;
+    }
+    
+}

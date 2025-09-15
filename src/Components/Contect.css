@@ -1,0 +1,35 @@
+.cotectform{
+    padding-top: 25px;
+    color: white;
+}
+.contectbg{
+    background-image: image-set('img1.jpg');
+
+}
+.star-contect-a{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    background-color: white;
+}
+.mapforclass{
+    width: 1400px;
+    height: 370px;
+    border-style: 0;
+    
+}
+@media only screen and (max-width: 768px) {
+    .contect{
+        overflow-x: hidden;
+    }
+    .contect .card{
+        margin-top: 11px;
+    width: 550px;
+    padding-right: 39px;
+    margin-bottom: 15px;
+    margin-right: 100px;
+    }
+
+    
+    
+}

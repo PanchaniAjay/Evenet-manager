@@ -1,0 +1,33 @@
+.signinbtn-1{
+    width: 100%;
+}
+.card{
+    margin-top: 10px;
+    width: 395px;
+}
+.padsignform-1{
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+@media only screen and (max-width: 768px) {
+    .changeuserditail .signining img {
+        /* overflow-x: hidden; */
+        /* width: 100%; */
+        /* max-width: 100%; */
+        height: 40vh;
+        /* object-fit: cover; */
+    }
+    .changeuserditail .card-in{
+        margin-top: 0px;
+    margin-left: 10px;
+    margin-right: 10px;
+    }
+    .changeuserditail .card{
+        width: 337px;
+        margin-left: 12px;
+    }
+
+    
+    
+}

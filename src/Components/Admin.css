@@ -1,0 +1,124 @@
+.sidebar {
+    position: fixed;
+    width: 136px;
+   height: 100vh;
+    z-index: 100;
+    padding: 3px 0 0; /* Adjust padding as needed */
+    box-shadow: inset -1px 0 0 rgba(0, 0, 0, .1);
+    background-color: #f8f9fa; /* Change background color */
+  }
+
+  /* Sidebar links style */
+  .sidebar .nav-link {
+    color: #333;
+  }
+
+  /* Content area */
+  .content {
+    margin-left: 0px; /* Adjust based on sidebar width */
+    /* padding: 10px; */
+  }
+  .admin-main{
+    background-color: rgba(0, 0, 255, 0.854);
+    color: white;
+    width:100%;
+    
+   
+  }
+  .floting{
+    float: left;
+  }
+  .floting-1{
+
+    display: flex;
+  }
+
+  .rows{
+    display: flex; /* Nested flex container to arrange items in a row */
+  flex-direction: row-reverse; /* Reverse the order of items in the row */
+  align-items: center; /* Align items vertically centered */
+  }
+
+  .part1 {
+    /* Styles for part1 (right side) */
+    margin-left: 10px; /* Example margin for spacing between items */
+  }
+
+  .part2 {
+    /* Styles for part2 (left side) */
+    margin-right: 10px; /* Example margin for spacing between items */
+  }
+  .newimg{
+    width: 55px;
+    border-radius: 50%;
+    margin-right: 10px;
+    margin-top: 8px;
+  }
+  .newimg-1{
+    width: 40px;
+    border-radius: 50%;
+    
+  }
+  .setimgdisplay{
+    display: flex;
+  }
+  .admintext{
+    margin: 1px;
+  }
+  .sidebar {
+    margin: 0;
+    padding: 0;
+    width: 15%;
+    background-color: #f1f1f1;
+    position: fixed;
+    height: 100%;
+    overflow: auto;
+  }
+  
+  .sidebar a {
+    display: block;
+    color: black;
+    padding: 16px;
+    text-decoration: none;
+  }
+   
+  .sidebar a.active {
+    background-color: #04AA6D;
+    color: white;
+  }
+  
+  .sidebar a:hover:not(.active) {
+    background-color: #555;
+    color: white;
+  }
+  
+  div.content {
+    margin-left: 200px;
+    padding: 1px 16px;
+    height: 1000px;
+  }
+  .padingforfix{
+    padding-top: 86px;
+  }
+  .adminnavpad{
+    padding-top: 0px;
+    margin-top: 0px;
+  }
+  .navbarbody{
+    display: block;
+    position: -webkit-sticky;
+
+    position: sticky;
+    top: 0px;
+  }
+
+  @media only screen and (max-width: 768px) {
+    .sidebar a {
+      display: block;
+      color: black;
+      padding: 10px 10px 10px 2px;
+      
+      text-decoration: none;
+    }
+    
+  }

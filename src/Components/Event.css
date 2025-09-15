@@ -1,0 +1,57 @@
+.abouttopevent img {
+    width: 100%;
+    object-fit: cover;
+    max-height: 50vh;
+    position: relative;
+
+}
+
+.card img {
+    /* height: 250px;
+    margin: 10px; */
+    padding: 40px;
+    background-image: image-set('img1.jpg');
+    /* background: none; */
+    border: none;
+    height: 300PX;
+    object-fit: cover;
+
+}
+
+.fontcole {
+    color: white;
+}
+
+.aboutbg .col-sm-4 {
+    padding-left: 27px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.aboutbg .col-sm-4.card {
+    margin-top: 10px;
+    width: 550px;
+}
+
+
+@media only screen and (max-width: 768px) {
+    .cardcp .card {
+        width: 340px !important;
+        margin: 20px;
+    }
+
+    .aboutbg .col-sm-4 {
+        padding-left: 2px;
+        padding-bottom: 1px;
+        padding-top: 1px;
+    }
+    .mainevent{
+        overflow-x: hidden;
+    }
+    .footer .col-sm-4  {
+        padding-left: 15px;
+        padding-bottom: 1px;
+        padding-top: 1px;
+
+    }
+}

@@ -1,0 +1,49 @@
+.mainbg{
+    background-image: image-set('img1.jpg');
+padding-top: 10px;
+}
+.mainbg-1-a{
+    color: white;
+    background-color: rgba(98, 98, 163, 0.3);
+    padding: 10px;
+
+}
+.mainbg-1-b{
+    color: white;
+    background-color: rgba(98, 98, 163, 0.3);
+    padding: 10px;
+
+
+
+}
+.mainbg-1{
+    margin-left: 300px;
+    margin-right: 300px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+
+}
+.mainbg-1-c{
+    color: white;
+    background-color: rgba(60, 82, 119, 0.925);
+    padding: 10px;
+}
+.btnforedit{
+    background-color: rgba(220, 220, 220, 0.548);
+    border: none;
+    color: black;
+    border-radius: 30%;
+
+
+}
+
+
+@media only screen and (max-width: 768px) {
+    .mainbg-1 {
+        margin-left: 10px;
+        margin-right: 10px;
+        padding-bottom: 0px;
+        padding-top: 10px;
+    }
+    
+}

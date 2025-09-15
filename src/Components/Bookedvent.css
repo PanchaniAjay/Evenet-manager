@@ -1,0 +1,31 @@
+.event-card2210 {
+    max-width: 400px;
+    margin: 20px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  .event-card .card-img {
+    height: 200px;
+    object-fit: cover;
+  }
+  .event-card .card-body {
+    background: #fbe4e2;
+  }
+  .event-card .details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+  }
+  .event-card .details div {
+    padding: 0 5px;
+  }
+  .event-card .location,
+  .event-card .time {
+    font-size: 14px;
+  }
+  .event-card .location i,
+  .event-card .time i {
+    margin-right: 5px;
+  }

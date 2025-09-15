@@ -1,0 +1,44 @@
+.newimg-2{
+    width: 75px;
+    border-radius: 50%;
+    margin: 40px;
+    
+}
+.newimgcolor{
+    background-color: rgba(128, 128, 128, 0.687);
+
+
+}
+.disfle{
+    display: flex;
+
+}
+.disflebtn{
+    margin: 10px;
+}
+.profiletextinput{
+    margin: 10px;
+    padding: 10px;
+    background-color: gainsboro;
+    border-radius: 2%;
+}
+.formwidth{
+    width: 30%;
+    margin-right: 10px;
+
+}
+.formflex{
+    display: flex;
+}
+
+@media only screen and (max-width: 768px) {
+    .formwidth{
+        width: 50%;
+        margin-right: 5px;
+    
+    }
+    .adminprofile{
+        overflow-x: hidden;
+    }
+    
+}

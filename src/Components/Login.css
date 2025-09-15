@@ -1,0 +1,55 @@
+/* Custom CSS for Login Form */
+.bg{
+    background-image: image-set('https://jthemes.net/themes/html/harmony-event/assets/images/slider/slider-bg5.jpg');
+   height:86vh;
+}
+  
+  .card {
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #ced4da; /* Bootstrap's default card border color */
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.1); /* Subtle shadow */
+  }
+  
+  .card-title {
+    margin-bottom: 1.5rem; /* Space below the title */
+  }
+  
+  .form-group {
+    margin-bottom: 1rem; /* Space between form groups */
+  }
+  
+  .btn-primary {
+    background-color: #007bff; /* Bootstrap's primary button color */
+    border-color: #007bff; /* Matching border color */
+  }
+  
+  .btn-primary:hover {
+    background-color: #0069d9; /* Darker shade on hover */
+    border-color: #0062cc; /* Matching border color */
+  }
+  .opacitycard{
+    opacity: 0.7;
+    padding-top: 100px;
+    padding-left: 381px;
+  }
+  
+
+
+  @media only screen and (max-width: 768px) {
+    .opacitycard {
+      opacity: 0.7;
+      padding-top: 110px;
+      padding-left: 1px;
+  }
+
+  .opacitycard .card{
+    width: 336px;
+  }
+
+  .bg{
+    height: 89vh;
+  }
+    
+  }
